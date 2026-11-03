@@ -1,15 +1,27 @@
 {
  "version": 1,
- "updated": "2026-10-28T14:12:57.011Z",
+ "updated": "2026-11-03T09:50:06.232Z",
  "banner": [
+  "photo-20261103-fk70x",
   "photo-20261028-cejs5",
   "photo-20261028-lbmjl",
-  "photo-20261028-bg7za",
   "new-1-uncle-fotor-20250831213814",
   "photo-20261028-00kaq",
   "image-42-kishan"
  ],
  "items": [
+  {
+   "id": "photo-20261103-fk70x",
+   "type": "photo",
+   "w": 3024,
+   "h": 4032,
+   "widths": [
+    480,
+    960,
+    1920
+   ],
+   "title": ""
+  },
   {
    "id": "video-20261028-ylu3g",
    "type": "video",
