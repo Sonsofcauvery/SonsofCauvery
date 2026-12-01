@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01T04:24:05.073Z",
+ "updated": "2026-12-01T04:24:44.157Z",
  "banner": [
   "photo-20261103-fk70x",
   "photo-20261028-cejs5",
@@ -12,16 +12,6 @@
   "image-19"
  ],
  "items": [
-  {
-   "id": "video-20261201-7zehh",
-   "type": "video",
-   "w": 464,
-   "h": 832,
-   "widths": [
-    480
-   ],
-   "title": ""
-  },
   {
    "id": "photo-20261103-fk70x",
    "type": "photo",
@@ -69,6 +59,18 @@
    "title": ""
   },
   {
+   "id": "image-6",
+   "type": "photo",
+   "title": "Foreign Adventure",
+   "w": 3024,
+   "h": 4032,
+   "widths": [
+    480,
+    960,
+    1920
+   ]
+  },
+  {
    "id": "image-2",
    "type": "photo",
    "title": "Foreign Adventure",
@@ -105,16 +107,14 @@
    "title": ""
   },
   {
-   "id": "image-6",
-   "type": "photo",
-   "title": "Foreign Adventure",
-   "w": 3024,
-   "h": 4032,
+   "id": "video-20261201-7zehh",
+   "type": "video",
+   "w": 464,
+   "h": 832,
    "widths": [
-    480,
-    960,
-    1920
-   ]
+    480
+   ],
+   "title": ""
   },
   {
    "id": "video-20261201-1qvc2",
