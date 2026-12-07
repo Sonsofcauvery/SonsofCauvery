@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T07:31:06.154Z",
+ "updated": "2026-12-07T07:31:54.486Z",
  "banner": [
   "photo-20261103-fk70x",
   "photo-20261028-cejs5",
@@ -119,7 +119,7 @@
     960,
     1920
    ],
-   "title": ""
+   "title": "Lake record 2.4 KG"
   },
   {
    "id": "video-20261201-1qvc2",
@@ -252,14 +252,14 @@
   {
    "id": "image-3",
    "type": "photo",
-   "title": "Rain Forest Adventure",
    "w": 4000,
    "h": 2250,
    "widths": [
     480,
     960,
     1920
-   ]
+   ],
+   "title": ""
   },
   {
    "id": "photo-20261028-b1kuz",
