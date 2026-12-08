@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T07:35:05.361Z",
+ "updated": "2026-12-08T05:33:09.305Z",
  "banner": [
   "photo-20261103-fk70x",
   "photo-20261028-cejs5",
@@ -11,7 +11,8 @@
   "image-42-kishan",
   "photo-20261201-o6p47",
   "photo-20261207-tmnop",
-  "image-2"
+  "image-2",
+  "photo-20261208-vbr8g"
  ],
  "items": [
   {
@@ -57,6 +58,16 @@
     480,
     960,
     1920
+   ],
+   "title": ""
+  },
+  {
+   "id": "video-20261208-v852e",
+   "type": "video",
+   "w": 720,
+   "h": 1280,
+   "widths": [
+    960
    ],
    "title": ""
   },
@@ -139,6 +150,28 @@
     480,
     960,
     1920
+   ],
+   "title": ""
+  },
+  {
+   "id": "photo-20261208-vbr8g",
+   "type": "photo",
+   "w": 6000,
+   "h": 4000,
+   "widths": [
+    480,
+    960,
+    1920
+   ],
+   "title": ""
+  },
+  {
+   "id": "video-20261208-enyjj",
+   "type": "video",
+   "w": 720,
+   "h": 1280,
+   "widths": [
+    960
    ],
    "title": ""
   },
